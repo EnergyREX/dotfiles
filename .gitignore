@@ -1,0 +1,6 @@
+*.bak*
+*.panacea-*
+home/.config/noctalia/plugins/*/settings.json
+home/.config/gtk-3.0/bookmarks
+home/.config/wayvnc/
+home/.config/autostart/mimeinfo.cache

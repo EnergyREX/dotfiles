@@ -1,0 +1,31 @@
+{
+  "position": "bottom",
+  "layer": "top",
+  "height": 36,
+  "margin-top": 0,
+  "margin-bottom": 0,
+  "modules-left": [],
+  "modules-center": ["custom/browser", "custom/terminal", "custom/files", "custom/appmenu"],
+  "modules-right": [],
+
+  "custom/browser": {
+    "format": "🌐",
+    "tooltip": "Abrir navegador",
+    "on-click": "chromium"
+  },
+  "custom/terminal": {
+    "format": "",
+    "tooltip": "Abrir terminal",
+    "on-click": "kitty"
+  },
+  "custom/files": {
+    "format": "",
+    "tooltip": "Abrir gestor de archivos",
+    "on-click": "thunar"
+  },
+  "custom/appmenu": {
+    "format": "",
+    "tooltip": "Aplicaciones",
+    "on-click": "wofi --show drun"
+  }
+}

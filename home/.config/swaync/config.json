@@ -1,0 +1,6 @@
+{
+  "position": "top-left",
+  "layer": "overlay",
+  "keyboard-shortcuts": true,
+  "notification-limit": 5
+}

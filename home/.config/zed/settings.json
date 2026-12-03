@@ -1,0 +1,62 @@
+{
+    "experimental.theme_overrides": {
+        "background": "#1b2b34",
+        "editor.background": "#1b2b34",
+        "pane.background": "#1b2b34",
+        "pane.inactive_background": "#1b2b34",
+        "side_bar.background": "#1b2b34",
+        "status_bar.background": "#1b2b34",
+        "title_bar.background": "#1b2b34",
+        "toolbar.background": "#1b2b34",
+        "tab_bar.background": "#1b2b34",
+        "project_panel.background": "#1b2b34",
+        "terminal.background": "#1b2b34",
+        "panel.background": "#1b2b34",
+        "search.background": "#1b2b34",
+        "editor.gutter.background": "#1b2b34",
+        "menu.background": "#1b2b34",
+        "popover.background": "#1b2b34",
+        "picker.background": "#1b2b34",
+        "elevated_surface.background": "#1b2b34",
+        "context_menu.background": "#1b2b34",
+        "dropdown.background": "#1b2b34",
+        "border": "#c65a4733",
+        "border.variant": "#c65a4733",
+        "element.active": "#c65a4733",
+        "element.selected": "#c65a4733",
+        "element.hover": "#c65a4715",
+        "tab.active_background": "#c65a4715",
+        "active_tab.border": "#c65a47",
+        "scrollbar.thumb.background": "#c65a4733",
+        "text": "#e5d1c5",
+        "editor.foreground": "#e5d1c5",
+        "editor.active_line_number.foreground": "#c65a47",
+        "editor.line_number.foreground": "#8a706b",
+        "syntax": {
+            "comment": {
+                "color": "#606060"
+            },
+            "string": {
+                "color": "#9e7770"
+            },
+            "keyword": {
+                "color": "#a8756c"
+            },
+            "function": {
+                "color": "#a8756c"
+            },
+            "type": {
+                "color": "#a8756c"
+            },
+            "operator": {
+                "color": "#a8756c"
+            },
+            "property": {
+                "color": "#8a706b"
+            },
+            "variable": {
+                "color": "#e5d1c5"
+            }
+        }
+    }
+}
