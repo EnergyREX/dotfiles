@@ -8,6 +8,8 @@ Dotfiles de mi sistema (Arch Linux, Hyprland/Niri, zsh).
 - `~/.config`: hypr, niri, waybar, rofi, wofi, swaync, quickshell, noctalia, eww, hyprshell, kitty, foot, ghostty, fish, btop, cava, fastfetch, neofetch, gtk-3.0/4.0, nvim, zed, flameshot, nano, git, autostart, environment.d, mimeapps, user-dirs
 - Servicios systemd de usuario (`~/.config/systemd/user`)
 
+Atajos de teclado: ver [KEYBINDINGS.md](KEYBINDINGS.md).
+
 ## Instalación
 
 ```sh
